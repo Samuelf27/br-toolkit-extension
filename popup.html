@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="head">
+    <span class="flag">🇧🇷</span>
+    <h1>BR Toolkit</h1>
+  </header>
+
+  <div class="grid">
+    <button class="gen" data-type="cpf">CPF</button>
+    <button class="gen" data-type="cnpj">CNPJ</button>
+    <button class="gen" data-type="pis">PIS</button>
+    <button class="gen" data-type="cep">CEP</button>
+    <button class="gen" data-type="phone">Telefone</button>
+    <button class="gen" data-type="person">Pessoa</button>
+  </div>
+
+  <div class="output" id="output">
+    <span class="hint">Clique para gerar um valor válido</span>
+  </div>
+
+  <footer class="foot">
+    <span id="copied" class="copied">Copiado! ✓</span>
+    <span class="by">por Samuel Ferreira</span>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
